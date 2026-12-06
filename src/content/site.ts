@@ -204,7 +204,7 @@ export const site = {
       slug: 'rostermania',
       title: 'Rostermania',
       description:
-        "Every LEC, LCS and LCK roster for the 2027 League of Legends offseason: contracts, agents, a sourced transfer feed and a drag-and-drop team builder. It drew **7M impressions on X**, **100k page views** and 93.5k visits in 30 days, and 34.6k clicks from Google. Next.js 16 on Postgres, 920 static pages in three languages, fed by a daily GitHub Actions pipeline and a Playwright scraper for X.",
+        "The 2027 League of Legends offseason across Europe, North America and Korea: every roster, contract and agent, a sourced transfer feed and a drag-and-drop team builder. It drew **7M impressions on X**, **100k page views** and 93.5k visits in 30 days, and 34.6k Google clicks. Next.js 16 on Postgres, 920 static pages in three languages, fed by a daily GitHub Actions pipeline and a Playwright X scraper.",
       year: '2026',
       tags: ['Next.js', 'TypeScript', 'PostgreSQL', 'Tailwind CSS', 'GitHub Actions', 'Playwright'],
       repo: 'https://github.com/ibrunob/rostermania',
