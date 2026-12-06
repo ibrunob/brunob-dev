@@ -69,11 +69,13 @@ export const site = {
       'companies around Asturias, and spent three months at MediaLab, where I ' +
       'wrote the **API**, the dashboard and the firmware of their sensor platform.',
     'The project I am proudest of is Rostermania, a tracker for the 2027 ' +
-      'League of Legends offseason. It followed every roster in the LEC, LCS ' +
-      'and LCK, with contracts, agents and a transfer timeline where every ' +
-      "rumour carried its source, and let anyone build next season's teams. " +
-      'It went round the **whole League of Legends scene** that winter, and I ' +
-      'built every part of it, from the data pipeline to the site.',
+      'offseason of League of Legends esports. It followed every player and ' +
+      'contract in the top European, North American and Korean leagues, ' +
+      'with a transfer timeline where every rumour carried its source, and ' +
+      "let anyone build next season's teams. It went round the whole scene: " +
+      '**7 million impressions on X** and **100,000 page views in a month**, ' +
+      'plus 34,600 clicks from Google Search. I built every part of it, ' +
+      'from the data pipeline to the site.',
   ],
 
   about: [
