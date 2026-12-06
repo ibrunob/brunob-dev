@@ -68,12 +68,15 @@ export const site = {
       'between I have written **internal tooling** in Java, Kotlin and Python for ' +
       'companies around Asturias, and spent three months at MediaLab, where I ' +
       'wrote the **API**, the dashboard and the firmware of their sensor platform.',
-    'The project I am proudest of started as a way to visualise the 4,096 ' +
-      'possible outcomes of the last LEC matchday. The tool ended up on ' +
-      'stream in the hands of **major figures of the esports scene**: Ibai, ' +
-      'Caedrel and LoL Esports. It pulled over **40,000 unique visitors**, ' +
-      '1.5 million requests and a peak of more than 10,000 people on the ' +
-      'site at once, with responses staying under two seconds.',
+    'The project I am proudest of is Rostermania, a tracker for the 2027 ' +
+      'League of Legends offseason. It followed every roster in the LEC, LCS ' +
+      'and LCK with contract ends, agents and a sourced transfer timeline, ' +
+      "and let anyone build next season's teams by dragging players into " +
+      'place. It went round the whole League of Legends scene, with **7 ' +
+      'million impressions on X** and **100,000 page views in a month**, ' +
+      'plus 34,600 clicks from Google Search. Behind it sat a daily data ' +
+      'pipeline, a Postgres database and an admin panel for publishing ' +
+      'signings, in three languages.',
   ],
 
   about: [
@@ -196,6 +199,20 @@ export const site = {
 
   projects: [
     {
+      // Figures: X impressions from Bruno; page views from Cloudflare Web
+      // Analytics (99.99k in the 30 days to 6 Dec 2026, bots excluded).
+      // The repository goes public in December 2026; until then the link 404s.
+      slug: 'rostermania',
+      title: 'Rostermania',
+      description:
+        "Every League of Legends roster in the LEC, LCS and LCK for the 2027 offseason: contract ends, agents, a sourced transfer timeline and a drag-and-drop builder for next season's teams. It went round the whole LoL scene, with **7M impressions on X** and **100k page views in 30 days**. Next.js on Postgres, in three languages, now archived on GitHub Pages.",
+      year: '2026',
+      tags: ['Next.js', 'TypeScript', 'PostgreSQL', 'Tailwind CSS'],
+      repo: 'https://github.com/ibrunob/rostermania',
+      demo: 'https://rostermania.brunob.dev',
+      featured: true,
+    },
+    {
       slug: 'dupay',
       title: 'dupay.lol',
       description:
@@ -206,19 +223,6 @@ export const site = {
       featured: true,
     },
     {
-      // Figures from Cloudflare Web Analytics (30 days to 6 Dec 2026, bots
-      // excluded: 99.99k page views, 93.5k visits) and Google Search Console.
-      // The repository is private; if it is ever published, add `repo` here.
-      slug: 'rostermania',
-      title: 'Rostermania',
-      description:
-        "Every League of Legends roster in the LEC, LCS and LCK for the 2027 offseason, with contract ends, agents, a sourced transfer timeline and a drag-and-drop builder for next season's teams, in three languages. It drew **100k page views in 30 days** and 34.6k clicks from Google Search. Built with Next.js on Postgres, now archived as a static site on GitHub Pages.",
-      year: '2026',
-      tags: ['Next.js', 'TypeScript', 'PostgreSQL', 'Tailwind CSS'],
-      demo: 'https://rostermania.brunob.dev',
-      featured: true,
-    },
-    {
       slug: 'lec-scenarios',
       title: 'LEC final-matchday scenario visualiser',
       description:
@@ -226,7 +230,6 @@ export const site = {
       year: '2026',
       tags: ['Web', 'Scaling'],
       demo: 'https://brunob.me/lecVersus/',
-      featured: true,
     },
     {
       // Repositories in the MediaLabUniovi organisation are private; the demo
