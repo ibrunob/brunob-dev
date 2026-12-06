@@ -206,6 +206,19 @@ export const site = {
       featured: true,
     },
     {
+      // Figures from Cloudflare Web Analytics (30 days to 6 Dec 2026, bots
+      // excluded: 99.99k page views, 93.5k visits) and Google Search Console.
+      // The repository is private; if it is ever published, add `repo` here.
+      slug: 'rostermania',
+      title: 'Rostermania',
+      description:
+        "Every League of Legends roster in the LEC, LCS and LCK for the 2027 offseason, with contract ends, agents, a sourced transfer timeline and a drag-and-drop builder for next season's teams, in three languages. It drew **100k page views in 30 days** and 34.6k clicks from Google Search. Built with Next.js on Postgres, now archived as a static site on GitHub Pages.",
+      year: '2026',
+      tags: ['Next.js', 'TypeScript', 'PostgreSQL', 'Tailwind CSS'],
+      demo: 'https://rostermania.brunob.dev',
+      featured: true,
+    },
+    {
       slug: 'lec-scenarios',
       title: 'LEC final-matchday scenario visualiser',
       description:
