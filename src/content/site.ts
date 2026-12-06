@@ -70,13 +70,10 @@ export const site = {
       'wrote the **API**, the dashboard and the firmware of their sensor platform.',
     'The project I am proudest of is Rostermania, a tracker for the 2027 ' +
       'League of Legends offseason. It followed every roster in the LEC, LCS ' +
-      'and LCK with contract ends, agents and a sourced transfer timeline, ' +
-      "and let anyone build next season's teams by dragging players into " +
-      'place. It went round the whole League of Legends scene, with **7 ' +
-      'million impressions on X** and **100,000 page views in a month**, ' +
-      'plus 34,600 clicks from Google Search. Behind it sat a daily data ' +
-      'pipeline, a Postgres database and an admin panel for publishing ' +
-      'signings, in three languages.',
+      'and LCK, with contracts, agents and a transfer timeline where every ' +
+      "rumour carried its source, and let anyone build next season's teams. " +
+      'It went round the **whole League of Legends scene** that winter, and I ' +
+      'built every part of it, from the data pipeline to the site.',
   ],
 
   about: [
@@ -205,9 +202,9 @@ export const site = {
       slug: 'rostermania',
       title: 'Rostermania',
       description:
-        "Every League of Legends roster in the LEC, LCS and LCK for the 2027 offseason: contract ends, agents, a sourced transfer timeline and a drag-and-drop builder for next season's teams. It went round the whole LoL scene, with **7M impressions on X** and **100k page views in 30 days**. Next.js on Postgres, in three languages, now archived on GitHub Pages.",
+        "Every LEC, LCS and LCK roster for the 2027 League of Legends offseason: contracts, agents, a sourced transfer feed and a drag-and-drop team builder. It drew **7M impressions on X**, **100k page views** and 93.5k visits in 30 days, and 34.6k clicks from Google. Next.js 16 on Postgres, 920 static pages in three languages, fed by a daily GitHub Actions pipeline and a Playwright scraper for X.",
       year: '2026',
-      tags: ['Next.js', 'TypeScript', 'PostgreSQL', 'Tailwind CSS'],
+      tags: ['Next.js', 'TypeScript', 'PostgreSQL', 'Tailwind CSS', 'GitHub Actions', 'Playwright'],
       repo: 'https://github.com/ibrunob/rostermania',
       demo: 'https://rostermania.brunob.dev',
       featured: true,
