@@ -212,13 +212,15 @@ export const site = {
       featured: true,
     },
     {
+      // The live app is paused and dupay.lol redirects to the static demo, which
+      // runs the seed ideas in the browser (no sign-in, payments or email).
       slug: 'dupay',
       title: 'dupay.lol',
       description:
-        'A live demand market for products nobody has built yet. You describe an idea and set the price points, visitors say what they would actually pay, and ideas rank by **willingness to pay**. Voting needs no account, so everything submitted is moderated and validated first. Next.js on Vercel, and what I am working on right now.',
+        'A live demand market for products nobody has built yet. You describe an idea and set the price points, visitors say what they would actually pay, and ideas rank by **willingness to pay**. Voting needs no account, so everything submitted is moderated and validated first. Next.js on Postgres, with sign-in with X, **Stripe** for paid features and Resend for email. The live market is paused; the demo runs its sample ideas in your browser.',
       year: '2026',
-      tags: ['Next.js', 'React', 'Vercel', 'Guardrails'],
-      demo: 'https://dupay.lol',
+      tags: ['Next.js', 'React', 'PostgreSQL', 'Stripe', 'Guardrails'],
+      demo: 'https://dupay.brunob.dev',
       featured: true,
     },
     {
